@@ -1,0 +1,29 @@
+# Core Framework
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+pydantic-settings
+
+# LangChain Core
+langchain
+langchain-core
+langchain-community
+
+# NVIDIA AI Integration
+langchain-nvidia-ai-endpoints
+
+# Vector Store
+qdrant-client
+langchain-qdrant
+
+# Document Processing
+pypdf
+python-multipart
+
+# Async Support
+httpx
+sse-starlette
+
+# Utilities
+tenacity

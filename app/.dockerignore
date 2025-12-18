@@ -1,0 +1,39 @@
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Ignore environment files (will be injected at runtime)
+.env
+.env.*
+*.env
+
+# Ignore virtual environments
+venv/
+env/
+.venv/
+
+# Ignore IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Ignore git
+.git/
+.gitignore
+
+# Ignore docs and tests
+*.md
+tests/
+docs/
+
+# Ignore logs
+*.log
+logs/
+
+# Ignore local data
+data/
+*.db
+*.sqlite
